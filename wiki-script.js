@@ -38,7 +38,33 @@ function toggleWikipedia_history() {
 		section.style.display = "none";
 		}
 }
-/* ToggleWikipedia 3 References */
+/* ToggleWikipedia 3 See also */
+function toggleWikipedia_See_also() {
+	const section =
+		document.getElementById("wikipedia-section-see-also");
+		if (
+		section.style.display === "none" ||
+		section.style.display === ""
+		) {
+		section.style.display = "block";
+		} else {
+		section.style.display = "none";
+		}
+}
+/* ToggleWikipedia 4 Notes */
+function toggleWikipedia_notes() {
+	const section =
+		document.getElementById("wikipedia-section-notes");
+		if (
+			section.style.display === "none" ||
+			section.style.display === ""
+		) {
+			section.style.display = "block";
+		} else  {
+			section.style.display = "none";
+		}
+}
+/* ToggleWikipedia 5 References */
 function toggleWikipedia_references() {
 	const section =
 		document.getElementById("wikipedia-section-references");
@@ -51,10 +77,10 @@ function toggleWikipedia_references() {
 		section.style.display = "none";
 		}
 }
-/* ToggleWikipedia 4 See also */
-function toggleWikipedia_See_also() {
+/* ToggleWikipedia 6 External Link */
+function togglewikipedia_external_links() {
 	const section =
-		document.getElementById("wikipedia-section-see-also");
+		document.getElementById("wikipedia-section-external-links");
 		if (
 		section.style.display === "none" ||
 		section.style.display === ""
